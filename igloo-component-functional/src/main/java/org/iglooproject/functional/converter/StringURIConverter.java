@@ -5,7 +5,7 @@ import java.net.URISyntaxException;
 
 public class StringURIConverter extends SerializableConverter2<String, URI> {
 
-  private static final long serialVersionUID = -3571532814668198117L;
+  private static final long serialVersionUID = 1L;
 
   private static final StringURIConverter INSTANCE = new StringURIConverter();
 

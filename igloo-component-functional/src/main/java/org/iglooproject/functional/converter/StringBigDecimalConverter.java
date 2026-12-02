@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 
 public class StringBigDecimalConverter extends SerializableConverter2<String, BigDecimal> {
 
-  private static final long serialVersionUID = -1296083611279109238L;
+  private static final long serialVersionUID = 1L;
 
   private static final StringBigDecimalConverter INSTANCE = new StringBigDecimalConverter();
 

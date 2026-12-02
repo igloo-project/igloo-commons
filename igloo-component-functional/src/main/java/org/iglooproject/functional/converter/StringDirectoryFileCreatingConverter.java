@@ -7,7 +7,7 @@ import org.apache.commons.lang3.StringUtils;
 
 public class StringDirectoryFileCreatingConverter extends SerializableConverter2<String, File> {
 
-  private static final long serialVersionUID = -6672092559745089329L;
+  private static final long serialVersionUID = 1L;
 
   private static final StringDirectoryFileCreatingConverter INSTANCE =
       new StringDirectoryFileCreatingConverter();

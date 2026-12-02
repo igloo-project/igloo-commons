@@ -10,7 +10,7 @@ import org.bindgen.Bindable;
 @Bindable
 public class BatchReport implements Serializable {
 
-  private static final long serialVersionUID = 2058290436066602760L;
+  private static final long serialVersionUID = 1L;
 
   public static final String GLOBAL_CONTEXT = "GLOBAL";
 

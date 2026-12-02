@@ -25,7 +25,7 @@ import org.iglooproject.mail.api.SimpleRecipient;
 public class StringEmailNotificationRecipientCollectionConverter<T, C extends Collection<T>>
     extends SerializableConverter2<String, List<INotificationRecipient>> {
 
-  private static final long serialVersionUID = -7987113207382904621L;
+  private static final long serialVersionUID = 1L;
 
   private static final String GROUP_LABEL = "label";
   private static final String GROUP_EMAIL = "email";

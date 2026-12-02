@@ -7,5 +7,5 @@ import java.io.Serializable;
 public abstract class AbstractSerializableEquivalence<T> extends Equivalence<T>
     implements Serializable {
 
-  private static final long serialVersionUID = 221437391205244335L;
+  private static final long serialVersionUID = 1L;
 }

@@ -4,7 +4,7 @@ import java.util.Locale;
 
 public class StringLocaleConverter extends SerializableConverter2<String, Locale> {
 
-  private static final long serialVersionUID = 8633316609817518033L;
+  private static final long serialVersionUID = 1L;
 
   private static final StringLocaleConverter INSTANCE = new StringLocaleConverter();
 

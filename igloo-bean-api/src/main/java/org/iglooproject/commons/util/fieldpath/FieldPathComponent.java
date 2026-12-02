@@ -4,7 +4,7 @@ import java.io.Serializable;
 
 public abstract class FieldPathComponent implements Serializable {
 
-  private static final long serialVersionUID = -8327444733903379047L;
+  private static final long serialVersionUID = 1L;
 
   public abstract String getName();
 

@@ -9,7 +9,7 @@ import org.bindgen.Bindable;
 @Bindable
 public class BatchReportItem implements Serializable {
 
-  private static final long serialVersionUID = -8250079955023459814L;
+  private static final long serialVersionUID = 1L;
 
   private String message;
 

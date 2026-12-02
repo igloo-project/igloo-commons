@@ -41,7 +41,7 @@ public class FieldPath
     implements Iterable<FieldPathComponent>,
         Serializable { // NOSONAR: this class CANNOT be final because of the ROOT static field.
 
-  private static final long serialVersionUID = 2486324046309761966L;
+  private static final long serialVersionUID = 1L;
 
   public static final FieldPath ROOT =
       new FieldPath(List.of()) {

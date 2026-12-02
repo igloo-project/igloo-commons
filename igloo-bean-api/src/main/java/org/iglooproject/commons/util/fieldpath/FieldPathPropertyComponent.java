@@ -5,7 +5,7 @@ import org.apache.commons.lang3.builder.HashCodeBuilder;
 
 public class FieldPathPropertyComponent extends FieldPathComponent {
 
-  private static final long serialVersionUID = 2111693502794024737L;
+  private static final long serialVersionUID = 1L;
 
   public static final char PROPERTY_SEPARATOR_CHAR = '.';
 

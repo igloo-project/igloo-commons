@@ -11,7 +11,7 @@ import org.iglooproject.functional.Supplier2;
 public class StringCollectionConverter<T, C extends Collection<T>>
     extends SerializableConverter2<String, C> {
 
-  private static final long serialVersionUID = 8592902832190269705L;
+  private static final long serialVersionUID = 1L;
 
   private final Converter<String, T> converter;
 

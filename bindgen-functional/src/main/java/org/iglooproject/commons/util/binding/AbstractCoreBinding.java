@@ -11,7 +11,7 @@ import org.iglooproject.functional.SerializablePredicate2;
 public class AbstractCoreBinding<R, P, T> extends AbstractBinding<R, P, T>
     implements ICoreBinding<R, T> {
 
-  private static final long serialVersionUID = 6398238108193037144L;
+  private static final long serialVersionUID = 1L;
 
   public AbstractCoreBinding() {
     super();

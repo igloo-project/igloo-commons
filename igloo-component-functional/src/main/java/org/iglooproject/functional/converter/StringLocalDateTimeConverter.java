@@ -6,7 +6,7 @@ import java.time.temporal.TemporalAccessor;
 
 public class StringLocalDateTimeConverter extends AbstractStringTemporalConverter<LocalDateTime> {
 
-  private static final long serialVersionUID = -122118537439323955L;
+  private static final long serialVersionUID = 1L;
 
   private static final StringLocalDateTimeConverter INSTANCE = new StringLocalDateTimeConverter();
 

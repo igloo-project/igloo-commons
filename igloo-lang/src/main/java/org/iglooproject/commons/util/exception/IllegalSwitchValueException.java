@@ -2,7 +2,7 @@ package org.iglooproject.commons.util.exception;
 
 public class IllegalSwitchValueException extends IllegalStateException {
 
-  private static final long serialVersionUID = -6115037077521374684L;
+  private static final long serialVersionUID = 1L;
 
   public IllegalSwitchValueException(Object value) {
     super(

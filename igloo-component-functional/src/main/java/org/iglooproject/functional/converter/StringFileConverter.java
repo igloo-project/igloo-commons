@@ -7,7 +7,7 @@ import org.apache.commons.lang3.StringUtils;
 
 public class StringFileConverter extends SerializableConverter2<String, File> {
 
-  private static final long serialVersionUID = -7238431204728065705L;
+  private static final long serialVersionUID = 1L;
 
   private final FileFilter filter;
 

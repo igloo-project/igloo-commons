@@ -13,7 +13,7 @@ import org.danekja.java.util.function.serializable.SerializablePredicate;
  */
 public final class AnyTldDomainValidator extends RegexValidator implements Serializable {
 
-  private static final long serialVersionUID = 6571374115899151352L;
+  private static final long serialVersionUID = 1L;
 
   static final String DOMAIN_LABEL_REGEX =
       "[\\p{L}\\p{Digit}](?>[\\p{L}\\p{Digit}_-]*[\\p{L}\\p{Digit}])*";
