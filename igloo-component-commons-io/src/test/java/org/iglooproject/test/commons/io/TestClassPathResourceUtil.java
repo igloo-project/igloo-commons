@@ -109,7 +109,6 @@ class TestClassPathResourceUtil {
     String content = "content";
     try (FileWriter fw = new FileWriter(file)) {
       new BufferedWriter(fw).append(content).close();
-      ;
     }
     ClassPathResourceHelper helper = new ClassPathResourceHelper();
     InputStream stream = helper.openStream(file.toURI().toURL());
