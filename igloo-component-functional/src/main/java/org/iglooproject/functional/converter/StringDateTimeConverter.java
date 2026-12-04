@@ -8,7 +8,7 @@ import org.apache.commons.lang3.time.DateUtils;
 
 public class StringDateTimeConverter extends SerializableConverter2<String, Date> {
 
-  private static final long serialVersionUID = 6918344339483367777L;
+  private static final long serialVersionUID = 1L;
 
   private static final StringDateTimeConverter INSTANCE = new StringDateTimeConverter();
 

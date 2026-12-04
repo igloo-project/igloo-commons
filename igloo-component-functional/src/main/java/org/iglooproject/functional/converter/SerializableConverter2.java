@@ -7,11 +7,11 @@ import org.iglooproject.functional.SerializableFunction2;
 public abstract class SerializableConverter2<A, B> extends Converter<A, B>
     implements SerializableFunction2<A, B> {
 
-  private static final long serialVersionUID = 2071368919822452496L;
+  private static final long serialVersionUID = 1L;
 
   public static final <A, B> SerializableConverter2<A, B> from(Converter<A, B> converter) {
     Objects.requireNonNull(converter);
-    return new SerializableConverter2<A, B>() {
+    return new SerializableConverter2<>() {
       private static final long serialVersionUID = 1L;
 
       @Override

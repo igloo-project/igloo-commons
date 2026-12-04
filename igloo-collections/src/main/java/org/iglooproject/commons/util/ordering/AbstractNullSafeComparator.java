@@ -7,7 +7,7 @@ import java.util.Comparator;
 public abstract class AbstractNullSafeComparator<T> extends Ordering<T>
     implements Comparator<T>, Serializable {
 
-  private static final long serialVersionUID = -8608152531755599680L;
+  private static final long serialVersionUID = 1L;
 
   private final int orderIfLeftNull;
   private final int orderIfRightNull;

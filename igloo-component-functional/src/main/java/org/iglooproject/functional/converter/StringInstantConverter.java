@@ -6,7 +6,7 @@ import java.time.temporal.TemporalAccessor;
 
 public class StringInstantConverter extends AbstractStringTemporalConverter<Instant> {
 
-  private static final long serialVersionUID = 5126003436945781643L;
+  private static final long serialVersionUID = 1L;
 
   private static final StringInstantConverter INSTANCE = new StringInstantConverter();
 

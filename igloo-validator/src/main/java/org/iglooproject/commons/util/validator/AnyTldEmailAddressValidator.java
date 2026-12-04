@@ -7,7 +7,7 @@ import org.danekja.java.util.function.serializable.SerializablePredicate;
 /** An {@link EmailValidator} relying on {@link AnyTldDomainValidator} for domain validation. */
 public class AnyTldEmailAddressValidator extends EmailValidator implements Serializable {
 
-  private static final long serialVersionUID = 3764517887042593145L;
+  private static final long serialVersionUID = 1L;
 
   private static final AnyTldEmailAddressValidator INSTANCE =
       new AnyTldEmailAddressValidator(false);

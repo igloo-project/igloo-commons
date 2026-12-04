@@ -7,7 +7,7 @@ import org.apache.commons.lang3.StringUtils;
 
 public class StringDirectoryFileCreatingConverter extends SerializableConverter2<String, File> {
 
-  private static final long serialVersionUID = -6672092559745089329L;
+  private static final long serialVersionUID = 1L;
 
   private static final StringDirectoryFileCreatingConverter INSTANCE =
       new StringDirectoryFileCreatingConverter();
@@ -30,7 +30,7 @@ public class StringDirectoryFileCreatingConverter extends SerializableConverter2
         try {
           FileUtils.forceMkdir(directory);
           return directory;
-        } catch (IOException e) {
+        } catch (IOException _) {
           throw new IllegalStateException(
               "The directory " + path + " does not exist and it is impossible to create it.");
         }

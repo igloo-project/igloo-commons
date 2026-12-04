@@ -7,7 +7,7 @@ import java.time.temporal.TemporalAccessor;
 public abstract class AbstractStringTemporalConverter<T extends Temporal>
     extends SerializableConverter2<String, T> {
 
-  private static final long serialVersionUID = -2129154130345491911L;
+  private static final long serialVersionUID = 1L;
 
   protected AbstractStringTemporalConverter() {}
 

@@ -15,8 +15,8 @@ public final class Equivalences {
 
   @SuppressWarnings({"unchecked", "rawtypes"})
   private static final Equivalence<? extends Comparable> COMPARABLE_EQUIVALENCE =
-      new AbstractSerializableEquivalence<Comparable>() {
-        private static final long serialVersionUID = -6403530720447387732L;
+      new AbstractSerializableEquivalence<>() {
+        private static final long serialVersionUID = 1L;
 
         @Override
         protected boolean doEquivalent(Comparable left, Comparable right) {
@@ -38,8 +38,8 @@ public final class Equivalences {
   }
 
   private static final Equivalence<Date> DATE_EQUIVALENCE =
-      new AbstractSerializableEquivalence<Date>() {
-        private static final long serialVersionUID = 8680281926385852199L;
+      new AbstractSerializableEquivalence<>() {
+        private static final long serialVersionUID = 1L;
 
         @Override
         protected boolean doEquivalent(Date left, Date right) {

@@ -6,7 +6,7 @@ import org.apache.commons.lang3.StringUtils;
 
 public class StringBooleanConverter extends SerializableConverter2<String, Boolean> {
 
-  private static final long serialVersionUID = -4686524165984936767L;
+  private static final long serialVersionUID = 1L;
 
   private static final StringBooleanConverter INSTANCE = new StringBooleanConverter();
 

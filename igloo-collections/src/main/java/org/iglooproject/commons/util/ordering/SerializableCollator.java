@@ -21,7 +21,7 @@ import org.apache.commons.lang3.builder.ToStringStyle;
  */
 public final class SerializableCollator extends Ordering<String> implements Serializable {
 
-  private static final long serialVersionUID = -7694744450385630563L;
+  private static final long serialVersionUID = 1L;
 
   private final Locale locale;
 
@@ -80,10 +80,9 @@ public final class SerializableCollator extends Ordering<String> implements Seri
     if (obj == this) {
       return true;
     }
-    if (!(obj instanceof SerializableCollator)) {
+    if (!(obj instanceof SerializableCollator other)) {
       return false;
     }
-    SerializableCollator other = (SerializableCollator) obj;
     return new EqualsBuilder()
         .append(locale, other.locale)
         .append(collator, other.collator)

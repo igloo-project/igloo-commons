@@ -28,7 +28,7 @@ import java.time.temporal.TemporalUnit;
 abstract class AbstractTemporalDiscreteDomain<T extends Temporal & Comparable<? super T>>
     extends PartitionDiscreteDomain<T> implements Serializable {
 
-  private static final long serialVersionUID = -4325301510023825071L;
+  private static final long serialVersionUID = 1L;
 
   // this fields are transient; all instances of these objects are built as a readResolve-aware
   // object

@@ -13,7 +13,7 @@ import org.danekja.java.util.function.serializable.SerializablePredicate;
  */
 public final class AnyTldDomainAndPortValidator extends RegexValidator implements Serializable {
 
-  private static final long serialVersionUID = -8166436754268661547L;
+  private static final long serialVersionUID = 1L;
 
   private static final String PORT_REGEX = "\\d+";
   private static final String DOMAIN_NAME_AND_PORT_REGEX =

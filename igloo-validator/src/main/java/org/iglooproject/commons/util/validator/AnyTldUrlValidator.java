@@ -12,7 +12,7 @@ import org.danekja.java.util.function.serializable.SerializablePredicate;
  */
 public class AnyTldUrlValidator extends UrlValidator implements Serializable {
 
-  private static final long serialVersionUID = 5254830905190414225L;
+  private static final long serialVersionUID = 1L;
 
   private static final AnyTldUrlValidator INSTANCE = new AnyTldUrlValidator();
 
