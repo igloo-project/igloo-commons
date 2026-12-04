@@ -295,7 +295,7 @@ class TestFileUtils {
     assertThat(file1.createNewFile()).isTrue();
     assertThat(file2.createNewFile()).isTrue();
 
-    List<File> files = FileUtils.listFiles(subFolder, (f) -> f.getName().equals(file1.getName()));
+    List<File> files = FileUtils.listFiles(subFolder, f -> f.getName().equals(file1.getName()));
     assertThat(files).singleElement().isEqualTo(file1);
   }
 
