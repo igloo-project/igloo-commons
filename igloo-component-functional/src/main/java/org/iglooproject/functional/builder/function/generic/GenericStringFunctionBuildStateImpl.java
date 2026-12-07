@@ -209,27 +209,25 @@ public abstract class GenericStringFunctionBuildStateImpl<
 
   @Override
   public TStringState replaceAll(final Pattern pattern, final String replacement) {
-    return toString(
-        input -> {
-          if (input == null) {
-            return null;
-          } else {
-            Matcher matcher = pattern.matcher(input);
-            return matcher.replaceAll(replacement);
-          }
-        });
+    return toString(input -> {
+      if (input == null) {
+        return null;
+      } else {
+        Matcher matcher = pattern.matcher(input);
+        return matcher.replaceAll(replacement);
+      }
+    });
   }
 
   @Override
   public TStringState replaceAll(final CharMatcher charMatcher, final CharSequence replacement) {
-    return toString(
-        input -> {
-          if (input == null) {
-            return null;
-          } else {
-            return charMatcher.replaceFrom(input, replacement);
-          }
-        });
+    return toString(input -> {
+      if (input == null) {
+        return null;
+      } else {
+        return charMatcher.replaceFrom(input, replacement);
+      }
+    });
   }
 
   @Override
@@ -239,14 +237,13 @@ public abstract class GenericStringFunctionBuildStateImpl<
 
   @Override
   public TStringState removeAll(final CharMatcher charMatcher) {
-    return toString(
-        input -> {
-          if (input == null) {
-            return null;
-          } else {
-            return charMatcher.removeFrom(input);
-          }
-        });
+    return toString(input -> {
+      if (input == null) {
+        return null;
+      } else {
+        return charMatcher.removeFrom(input);
+      }
+    });
   }
 
   @Override
@@ -256,34 +253,32 @@ public abstract class GenericStringFunctionBuildStateImpl<
 
   @Override
   public TStringState extract(final Pattern pattern, final int group) {
-    return toString(
-        input -> {
-          if (input == null) {
-            return null;
-          } else {
-            Matcher matcher = pattern.matcher(input);
-            if (matcher.find()) {
-              return matcher.group(group);
-            } else {
-              return null;
-            }
-          }
-        });
+    return toString(input -> {
+      if (input == null) {
+        return null;
+      } else {
+        Matcher matcher = pattern.matcher(input);
+        if (matcher.find()) {
+          return matcher.group(group);
+        } else {
+          return null;
+        }
+      }
+    });
   }
 
   @Override
   public TStringState stripLineBreaks() {
-    return toString(
-        input -> {
-          if (input == null) {
-            return null;
-          }
+    return toString(input -> {
+      if (input == null) {
+        return null;
+      }
 
-          String cleanString = input.replace(StringUtils.CR + StringUtils.LF, " ");
-          cleanString = cleanString.replace(StringUtils.LF, " ");
-          cleanString = cleanString.replace(StringUtils.CR, " ");
+      String cleanString = input.replace(StringUtils.CR + StringUtils.LF, " ");
+      cleanString = cleanString.replace(StringUtils.LF, " ");
+      cleanString = cleanString.replace(StringUtils.CR, " ");
 
-          return cleanString;
-        });
+      return cleanString;
+    });
   }
 }

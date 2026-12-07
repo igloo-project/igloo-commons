@@ -78,19 +78,17 @@ class TestMediaType {
       Assertions.assertThat(mediaType.extensions()).as(mediaType.name()).isNotEmpty();
       Assertions.assertThat(mediaType.mimes())
           .as(mediaType.name())
-          .allSatisfy(
-              mime ->
-                  Assertions.assertThat(mime)
-                      .isEqualTo(mime.trim().toLowerCase(Locale.ROOT))
-                      .contains("/")
-                      .doesNotContain(";"));
+          .allSatisfy(mime ->
+              Assertions.assertThat(mime)
+                  .isEqualTo(mime.trim().toLowerCase(Locale.ROOT))
+                  .contains("/")
+                  .doesNotContain(";"));
       Assertions.assertThat(mediaType.extensions())
           .as(mediaType.name())
-          .allSatisfy(
-              extension ->
-                  Assertions.assertThat(extension)
-                      .isEqualTo(extension.trim().toLowerCase(Locale.ROOT))
-                      .doesNotStartWith("."));
+          .allSatisfy(extension ->
+              Assertions.assertThat(extension)
+                  .isEqualTo(extension.trim().toLowerCase(Locale.ROOT))
+                  .doesNotStartWith("."));
     }
 
     Assertions.assertThat(

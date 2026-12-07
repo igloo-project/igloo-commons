@@ -31,50 +31,47 @@ public class TestJsonRetrocompatibiliteIgloo5 {
 
     String jsonInstant =
         """
-          {
-              "instant" : 1743966600013,
-              "message" : "Début du traitement de synchronisation des Habilitations depuis l'API ATEE...",
-              "severity" : "INFO"
-          }
-          """;
+        {
+            "instant" : 1743966600013,
+            "message" : "Début du traitement de synchronisation des Habilitations depuis l'API ATEE...",
+            "severity" : "INFO"
+        }
+        """;
 
-    Assertions.assertThatThrownBy(
-            () ->
-                JsonMapper.builder()
-                    .configureForJackson2()
-                    .changeDefaultPropertyInclusion(
-                        incl -> incl.withValueInclusion(JsonInclude.Include.NON_EMPTY))
-                    .enable(SerializationFeature.INDENT_OUTPUT)
-                    .enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS)
-                    .build()
-                    .readerFor(BatchReportItem.class)
-                    .readValue(jsonBad))
+    Assertions.assertThatThrownBy(() ->
+            JsonMapper.builder()
+                .configureForJackson2()
+                .changeDefaultPropertyInclusion(
+                    incl -> incl.withValueInclusion(JsonInclude.Include.NON_EMPTY))
+                .enable(SerializationFeature.INDENT_OUTPUT)
+                .enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS)
+                .build()
+                .readerFor(BatchReportItem.class)
+                .readValue(jsonBad))
         .isInstanceOf(UnrecognizedPropertyException.class);
 
-    Assertions.assertThatCode(
-            () ->
-                JsonMapper.builder()
-                    .configureForJackson2()
-                    .changeDefaultPropertyInclusion(
-                        incl -> incl.withValueInclusion(JsonInclude.Include.NON_EMPTY))
-                    .enable(SerializationFeature.INDENT_OUTPUT)
-                    .enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS)
-                    .build()
-                    .readerFor(BatchReportItem.class)
-                    .readValue(jsonDate))
+    Assertions.assertThatCode(() ->
+            JsonMapper.builder()
+                .configureForJackson2()
+                .changeDefaultPropertyInclusion(
+                    incl -> incl.withValueInclusion(JsonInclude.Include.NON_EMPTY))
+                .enable(SerializationFeature.INDENT_OUTPUT)
+                .enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS)
+                .build()
+                .readerFor(BatchReportItem.class)
+                .readValue(jsonDate))
         .doesNotThrowAnyException();
 
-    Assertions.assertThatCode(
-            () ->
-                JsonMapper.builder()
-                    .configureForJackson2()
-                    .changeDefaultPropertyInclusion(
-                        incl -> incl.withValueInclusion(JsonInclude.Include.NON_EMPTY))
-                    .enable(SerializationFeature.INDENT_OUTPUT)
-                    .enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS)
-                    .build()
-                    .readerFor(BatchReportItem.class)
-                    .readValue(jsonInstant))
+    Assertions.assertThatCode(() ->
+            JsonMapper.builder()
+                .configureForJackson2()
+                .changeDefaultPropertyInclusion(
+                    incl -> incl.withValueInclusion(JsonInclude.Include.NON_EMPTY))
+                .enable(SerializationFeature.INDENT_OUTPUT)
+                .enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS)
+                .build()
+                .readerFor(BatchReportItem.class)
+                .readValue(jsonInstant))
         .doesNotThrowAnyException();
   }
 }
